@@ -1,37 +1,59 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
-[RequireComponent(typeof(CharacterController))]
-[RequireComponent(typeof(PlayerInput))]
 public class InputManager : MonoBehaviour
 {
-    private PlayerInput _playerInput;
+    [SerializeField]private PlayerInput playerInput;
 
-    public Vector2 Movement { get; private set; }
-    public bool IsJump { get; private set; }
-    public bool IsSprint { get; private set; }
-    public Vector2 MouseMovement { get; private set; }
+    public static Vector2 Movement { get; private set; }
+    public static bool IsJump { get; private set; }
+    public static bool IsSprint { get; private set; }
+    public static Vector2 MouseMovement { get; private set; }
+    public static bool IsZoom{ get; private set; } 
+    public static bool IsTap { get; private set; } =false;
+    
+    private InputAction _lookAction;
+    private InputAction _zoomAction;
 
-    private void Awake()
+    private void Start()
     {
-        if (_playerInput == null)
+        _lookAction = playerInput.actions["Look"];
+        _zoomAction = playerInput.actions["Zoom"];
+    }
+
+    private void Update()
+    {
+        if (_lookAction != null)
         {
-            _playerInput = GetComponent<PlayerInput>();
+            MouseMovement = _lookAction.ReadValue<Vector2>();
+        }
+
+        if (_zoomAction != null)
+        {
+            if (_zoomAction.inProgress)
+            {
+                IsZoom = true;
+            }
+            else
+            {
+                IsZoom = false;
+            }
         }
     }
 
     private void OnEnable()
     {
-        _playerInput.onActionTriggered += OnInputTriggered;
+        playerInput.onActionTriggered += OnInputTriggered;
     }
 
     private void OnDisable()
     {
-        _playerInput.onActionTriggered -= OnInputTriggered;
+        playerInput.onActionTriggered -= OnInputTriggered;
     }
 
-private void OnInputTriggered(InputAction.CallbackContext context)
+    private void OnInputTriggered(InputAction.CallbackContext context)
     {
         switch (context.action.name)
         {
@@ -39,16 +61,21 @@ private void OnInputTriggered(InputAction.CallbackContext context)
                 Movement = context.ReadValue<Vector2>();
                 break;
             case "Jump":
-                if(context.performed) IsJump = true;
+                if (context.performed) IsJump = true;
                 else if (context.canceled) IsJump = false;
                 break;
             case "Sprint":
-                if(context.performed)  IsSprint = true;
+                if (context.performed) IsSprint = true;
                 else if (context.canceled) IsSprint = false;
                 break;
-            case "Look" :
-                MouseMovement = context.ReadValue<Vector2>();
+            case "Tap":
+                IsTap = !IsTap;
                 break;
+                
         }
+    }
+    public static void EndJump()
+    {
+        IsJump = false;
     }
 }
