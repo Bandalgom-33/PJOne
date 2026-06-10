@@ -13,6 +13,7 @@ public class InputManager : MonoBehaviour
     public static Vector2 MouseMovement { get; private set; }
     public static bool IsZoom{ get; private set; } 
     public static bool IsTap { get; private set; } =false;
+    public static bool IsAttack { get; private set; } = false;
     
     private InputAction _lookAction;
     private InputAction _zoomAction;
@@ -71,11 +72,20 @@ public class InputManager : MonoBehaviour
             case "Tap":
                 IsTap = !IsTap;
                 break;
+            case "Attack":
+                if (context.performed) IsAttack = true;
+                else if (context.canceled) IsAttack = false;
+                break;
                 
         }
     }
     public static void EndJump()
     {
         IsJump = false;
+    }
+
+    public static void EndAttack()
+    {
+        IsAttack =false;
     }
 }

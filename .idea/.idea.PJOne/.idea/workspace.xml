@@ -12,33 +12,14 @@
   <component name="ChangeListManager">
     <list default="true" id="99f0bb1f-1872-4efa-a3d0-59a19fe440d9" name="변경" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.PJOne/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.PJOne/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Editor.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Editor/ReadmeEditor.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Editor/ReadmeEditor.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Icons.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Icons/URP.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Icons/URP.png.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Layout.wlt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Layout.wlt.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Readme.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Readme.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/StyleSheets.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/StyleSheets/ReadmeEditor.uss" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/StyleSheets/ReadmeEditor.uss.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/StyleSheets/ReadmeEditorDark.uss" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/StyleSheets/ReadmeEditorDark.uss.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/StyleSheets/ReadmeEditorLight.uss" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/StyleSheets/ReadmeEditorLight.uss.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Scripts/Camera/TestWeapon.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Scripts/Camera/TestWeapon.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Scripts/Camera/WeaponData.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Scripts/Camera/WeaponData.cs.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_Project/Scripts/Character/InputManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Scripts/Character/InputManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/Scripts/Character/PlayerMovement.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Scripts/Character/PlayerMovement.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_Project/Settings/PlayerControls.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Settings/PlayerControls.inputactions" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/URPProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/URPProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,15 +27,20 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="1" />
+    <option name="cachedIndexableFilesCount" value="3" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/Camera/WeaponData.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/Character/InputManager.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.cinemachine@285f38545487/Runtime/Behaviours/CinemachineFollowZoom.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/Combat/PlayerCombat.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/DateScriptableObject/ItemData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/DateScriptableObject/UnitData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/Enemy/EnemyCombat.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/Interacable/HealPackGenerator.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/Interface/IAttackable.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Scripts/Interface/IHealingable.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -62,61 +48,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000000030289" />
-      <entry key="S2" value="1.0073041088633876" />
-      <entry key="S5" value="1.5892190764264478" />
-      <entry key="S10" value="3.820462399426886" />
-      <entry key="S30" value="10.846421706027552" />
-      <entry key="S60" value="15.798884114413505" />
-      <entry key="M2" value="21.8063339370123" />
-      <entry key="M5" value="33.51048522905114" />
-      <entry key="M10" value="44.45750142998748" />
-      <entry key="M15" value="53.72907348729827" />
-      <entry key="M30" value="88.16505493133208" />
-      <entry key="H1" value="168.61837198168865" />
-      <entry key="H2" value="296.4972289557858" />
-      <entry key="H4" value="430.8567478444799" />
-      <entry key="D1" value="622.8015782929983" />
-      <entry key="W1" value="667.187338070796" />
+      <entry key="MS100" value="1.8334239196880127E-215" />
+      <entry key="MS500" value="1.1335385804855109E-43" />
+      <entry key="S2" value="2.6613577662693773E-11" />
+      <entry key="S5" value="1.1764698327975515E-4" />
+      <entry key="S10" value="0.021090781981552058" />
+      <entry key="S30" value="0.7025565541462159" />
+      <entry key="S60" value="1.814466893041692" />
+      <entry key="M2" value="3.2608200264580636" />
+      <entry key="M5" value="6.3882948728963616" />
+      <entry key="M10" value="14.250934656797432" />
+      <entry key="M15" value="28.046004753147308" />
+      <entry key="M30" value="87.94412706041678" />
+      <entry key="H1" value="221.6471071201345" />
+      <entry key="H2" value="452.1102954949188" />
+      <entry key="H4" value="749.7319705648918" />
+      <entry key="D1" value="1301.2192214950455" />
+      <entry key="W1" value="1451.6139530689145" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.878348601357961E-224" />
-      <entry key="S2" value="1.6753794971965574E-56" />
-      <entry key="S5" value="4.954832230214723E-23" />
-      <entry key="S10" value="8.046168226395439E-12" />
-      <entry key="S30" value="3.511188622371277E-4" />
-      <entry key="S60" value="0.032865509098321456" />
-      <entry key="M2" value="0.38581814253550456" />
-      <entry key="M5" value="2.489474689271042" />
-      <entry key="M10" value="5.817418833736919" />
-      <entry key="M15" value="8.779557806377468" />
-      <entry key="M30" value="18.218594979260484" />
-      <entry key="H1" value="38.52628587754284" />
-      <entry key="H2" value="70.13371921207359" />
-      <entry key="H4" value="103.28059531118731" />
-      <entry key="D1" value="150.94968700214807" />
-      <entry key="W1" value="162.0442106633946" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000034768" />
+      <entry key="S5" value="1.0000389755910712" />
+      <entry key="S10" value="1.0092182524130868" />
+      <entry key="S30" value="1.4278417722161016" />
+      <entry key="S60" value="2.3970373854960103" />
+      <entry key="M2" value="3.962479039903784" />
+      <entry key="M5" value="6.401908456088559" />
+      <entry key="M10" value="9.2351285357856" />
+      <entry key="M15" value="12.686920849431711" />
+      <entry key="M30" value="26.359966470184595" />
+      <entry key="H1" value="58.79379368491115" />
+      <entry key="H2" value="116.49068173473734" />
+      <entry key="H4" value="190.79178629405277" />
+      <entry key="D1" value="327.8381923425658" />
+      <entry key="W1" value="365.1958035309791" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.221454860285383E-4" />
-      <entry key="MS500" value="0.2002674693999" />
-      <entry key="S2" value="0.6747901001006987" />
-      <entry key="S5" value="1.3936026812750237" />
-      <entry key="S10" value="3.6158145524357095" />
-      <entry key="S30" value="10.652501269461377" />
-      <entry key="S60" value="15.688092126580909" />
-      <entry key="M2" value="22.089001934918393" />
-      <entry key="M5" value="35.92916465346047" />
-      <entry key="M10" value="50.22285416191566" />
-      <entry key="M15" value="62.464337847852256" />
-      <entry key="M30" value="106.34378936779288" />
-      <entry key="H1" value="207.10260418350776" />
-      <entry key="H2" value="366.5916319944859" />
-      <entry key="H4" value="534.1079209846032" />
-      <entry key="D1" value="773.7440116797221" />
-      <entry key="W1" value="829.2304343946367" />
+      <entry key="MS100" value="2.7423729021098467E-8" />
+      <entry key="MS500" value="0.030734439813320264" />
+      <entry key="S2" value="0.4187032437821382" />
+      <entry key="S5" value="0.7060768574427196" />
+      <entry key="S10" value="0.869111030628623" />
+      <entry key="S30" value="2.0520757991955154" />
+      <entry key="S60" value="4.14526425216249" />
+      <entry key="M2" value="7.166373900775854" />
+      <entry key="M5" value="12.74966798006691" />
+      <entry key="M10" value="23.450127354128302" />
+      <entry key="M15" value="40.69319101075515" />
+      <entry key="M30" value="114.25235194107937" />
+      <entry key="H1" value="280.38080520480486" />
+      <entry key="H2" value="568.5416848768494" />
+      <entry key="H4" value="940.4748104020761" />
+      <entry key="D1" value="1629.043108910992" />
+      <entry key="W1" value="1816.8074692882801" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -140,7 +126,7 @@
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Add/Input&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Add/CombatBase&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -203,6 +189,8 @@
       <workItem from="1781017380560" duration="5000" />
       <workItem from="1781017668586" duration="3420000" />
       <workItem from="1781068036300" duration="4572000" />
+      <workItem from="1781076373647" duration="8362000" />
+      <workItem from="1781096296168" duration="8532000" />
     </task>
     <servers />
   </component>
