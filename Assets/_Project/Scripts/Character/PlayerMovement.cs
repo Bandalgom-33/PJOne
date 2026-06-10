@@ -1,108 +1,82 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Serialization;
 
 [RequireComponent(typeof(CharacterController))]
 [RequireComponent(typeof(PlayerInput))]
 public class PlayerMovement : MonoBehaviour
 {
-    [Header("움직임 속성 값")]
+    [Header("Movement Settings")]
     [SerializeField] private float walkSpeed = 6f;
-    [SerializeField] private float sprintSpeed = 10f; 
-    [SerializeField] private float jumpHight = 8f;
+    [SerializeField] private float sprintSpeed = 10f; // 스프린트 속도 추가
+    [SerializeField] private float jumpForce = 8f;
     [SerializeField] private float gravity = -20f;
-    [SerializeField] private float mouseSensivity = 10f;
-    [SerializeField] private float rotationSmoothTime = 15f;
-    [Header("카메라 타겟 참조")]
-    [SerializeField] private Transform cameraTransform;
-    
-    public float MousSensivity =>  mouseSensivity;
 
     private CharacterController _controller;
     private PlayerInput _playerInput;
-    private Vector3 _verticalVelocity = Vector3.zero;
+    private Transform _cameraTransform;
+    
+    private Vector3 _velocity;
+    private bool _isGrounded;
+    private int _jumpCount = 0;
+    private bool _isSprinting = false; // 스프린트 상태 변수
 
     private void Awake()
     {
-        if (_playerInput == null)
-        {
-            _playerInput = GetComponent<PlayerInput>();
-        }
+        _controller = GetComponent<CharacterController>();
+        _playerInput = GetComponent<PlayerInput>();
+        
+        if (Camera.main != null) _cameraTransform = Camera.main.transform;
 
-        if (_controller == null)
-        {
-            _controller = GetComponent<CharacterController>();
-        }
-
-        if (cameraTransform == null)
-        {
-            cameraTransform = Camera.main.transform;
-        }
+        // Input System 이벤트 바인딩
+        _playerInput.actions["Jump"].performed += OnJump;
+        
+        // Sprint 버튼은 누를 때(started)와 뗄 때(canceled) 상태를 확인
+        _playerInput.actions["Sprint"].started += _ => _isSprinting = true;
+        _playerInput.actions["Sprint"].canceled += _ => _isSprinting = false;
     }
 
     private void Update()
     {
-        Vector3 currentmovement = Move() + Jump();
-        _controller.Move(currentmovement * Time.deltaTime);
-        RotateCharacter();
+        _isGrounded = _controller.isGrounded;
+        if (_isGrounded && _velocity.y < 0)
+        {
+            _velocity.y = -2f; // 바닥 밀착
+            _jumpCount = 0;    // 점프 초기화
+        }
+
+        ApplyMovement();
+
+        _velocity.y += gravity * Time.deltaTime;
+        _controller.Move(_velocity * Time.deltaTime);
     }
-    
-    
-    // 캐릭터 이동
-    private Vector3 Move()
+
+    private void ApplyMovement()
     {
-        Vector2 input = InputManager.Movement;
-        if (input.sqrMagnitude > 1)
+        Vector2 input = _playerInput.actions["Move"].ReadValue<Vector2>();
+        Vector3 forward = Vector3.ProjectOnPlane(_cameraTransform.forward, Vector3.up).normalized;
+        Vector3 right = Vector3.ProjectOnPlane(_cameraTransform.right, Vector3.up).normalized;
+        Vector3 move = (forward * input.y + right * input.x).normalized;
+
+        // 스프린트 상태에 따라 속도 결정
+        float currentSpeed = _isSprinting ? sprintSpeed : walkSpeed;
+        
+        if (move != Vector3.zero)
         {
-            input = input.normalized;
-        }
-        Vector3 cameraForward = cameraTransform.forward;
-        Vector3 cameraRight = cameraTransform.right;
-        cameraForward.y = 0;
-        cameraRight.y = 0;
-        cameraForward.Normalize();
-        cameraRight.Normalize();
-        Vector3 move = cameraForward * input.y + cameraRight * input.x;
-        if (InputManager.IsSprint)
-        {
-            return move * sprintSpeed;
-        }
-        else
-        {
-            return move * walkSpeed;
+            _controller.Move(move * currentSpeed * Time.deltaTime);
+            Quaternion targetRotation = Quaternion.LookRotation(forward);
+            transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 15f * Time.deltaTime);
         }
     }
 
-    private Vector3 Jump()
+    private void OnJump(InputAction.CallbackContext context)
     {
-        if (_controller.isGrounded)
+        if (context.performed)
         {
-            if (_verticalVelocity.y < 0) _verticalVelocity.y = -2.0f;
-            if (InputManager.IsJump)
+            if (_isGrounded || _jumpCount < 2)
             {
-                //위치 에너지 = 운동에너지 공식으로 목표 높이를 변수로 지정하기 위한 방식
-                _verticalVelocity.y = Mathf.Sqrt(jumpHight * -2f * gravity);
-                InputManager.EndJump();
+                _velocity.y = jumpForce;
+                _jumpCount++;
             }
-
-        }
-        else
-        {
-            _verticalVelocity.y += gravity * Time.deltaTime;
-        }
-        return  _verticalVelocity;
-    }
-    private void RotateCharacter()
-    {
-        if(cameraTransform == null) return;
-        Vector3 targetFoward = cameraTransform.forward;
-        targetFoward.y = 0;
-        if (targetFoward.sqrMagnitude > 0.001f)
-        {
-            targetFoward.Normalize();
-            Quaternion lookRotation = Quaternion.LookRotation(targetFoward);
-            transform.rotation = Quaternion.Slerp(transform.rotation, lookRotation, Time.deltaTime * rotationSmoothTime);
         }
     }
 }
