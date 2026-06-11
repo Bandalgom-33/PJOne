@@ -13,8 +13,10 @@
     <list default="true" id="99f0bb1f-1872-4efa-a3d0-59a19fe440d9" name="변경" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.PJOne/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.PJOne/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/PlayerTest.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/PlayerTest.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Combat/PlayerCombat.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Combat/PlayerCombat.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/HealPack.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/HealPack.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyCombat.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyCombat.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/DamageZone.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/DamageZone.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,7 +30,10 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Common/GlobalEnums.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/DamageZone.asset" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/HealPack.asset" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyStateManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarBillBoard.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarController.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -39,60 +44,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000298881392884" />
-      <entry key="S2" value="1.2387329264962623" />
-      <entry key="S5" value="2.5967882664622186" />
-      <entry key="S10" value="4.087518342436226" />
-      <entry key="S30" value="6.296078125798866" />
-      <entry key="S60" value="7.589870846968874" />
-      <entry key="M2" value="8.59101445753325" />
-      <entry key="M5" value="9.394601778086514" />
-      <entry key="M10" value="10.212638693644232" />
-      <entry key="M15" value="11.513313891765126" />
-      <entry key="M30" value="19.241107231835144" />
-      <entry key="H1" value="63.92791592820838" />
-      <entry key="H2" value="225.93490832994536" />
-      <entry key="H4" value="558.3766455077218" />
-      <entry key="D1" value="1455.8643190643154" />
-      <entry key="W1" value="1754.3864693580917" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000028932" />
+      <entry key="S5" value="1.000024251987791" />
+      <entry key="S10" value="1.005152180815135" />
+      <entry key="S30" value="1.365452331055412" />
+      <entry key="S60" value="2.4905238604168645" />
+      <entry key="M2" value="4.222952618221492" />
+      <entry key="M5" value="7.04618099558824" />
+      <entry key="M10" value="11.244658216414605" />
+      <entry key="M15" value="17.73157714990837" />
+      <entry key="M30" value="47.06336039556189" />
+      <entry key="H1" value="109.53125742290499" />
+      <entry key="H2" value="251.2420121930766" />
+      <entry key="H4" value="563.8235405132606" />
+      <entry key="D1" value="1586.848518642949" />
+      <entry key="W1" value="1966.3256381543883" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.2874145236676366E-49" />
-      <entry key="MS500" value="1.667031018530417E-10" />
-      <entry key="S2" value="0.003593237867242242" />
-      <entry key="S5" value="0.10541634318029917" />
-      <entry key="S10" value="0.3375676142116434" />
-      <entry key="S30" value="0.9231864265502964" />
-      <entry key="S60" value="1.3147938244220982" />
-      <entry key="M2" value="1.6074964186052647" />
-      <entry key="M5" value="1.8450154236711975" />
-      <entry key="M10" value="2.4864779750119657" />
-      <entry key="M15" value="3.875425608382434" />
-      <entry key="M30" value="9.374724933514898" />
-      <entry key="H1" value="24.076744801635797" />
-      <entry key="H2" value="65.81233239864704" />
-      <entry key="H4" value="148.38741232356202" />
-      <entry key="D1" value="370.1992375676542" />
-      <entry key="W1" value="443.9998163754479" />
+      <entry key="MS100" value="0.001847768841260929" />
+      <entry key="MS500" value="0.2840073161966716" />
+      <entry key="S2" value="0.7300160053513386" />
+      <entry key="S5" value="0.8817811913933525" />
+      <entry key="S10" value="0.9467115743471448" />
+      <entry key="S30" value="1.2622613543592878" />
+      <entry key="S60" value="1.8474540976312759" />
+      <entry key="M2" value="2.6156490131222303" />
+      <entry key="M5" value="4.398972693313386" />
+      <entry key="M10" value="8.087113579856625" />
+      <entry key="M15" value="12.880742523729268" />
+      <entry key="M30" value="29.191903400432683" />
+      <entry key="H1" value="56.65470894541378" />
+      <entry key="H2" value="103.02986727485302" />
+      <entry key="H4" value="188.23725145982098" />
+      <entry key="D1" value="449.1482947642416" />
+      <entry key="W1" value="544.5173856519946" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.5484860822398937E-5" />
-      <entry key="MS500" value="0.12059986427281778" />
-      <entry key="S2" value="0.8028021207442895" />
-      <entry key="S5" value="2.386611147062273" />
-      <entry key="S10" value="4.1706669486664305" />
-      <entry key="S30" value="7.0221353703458655" />
-      <entry key="S60" value="8.748354087143422" />
-      <entry key="M2" value="10.09466524898156" />
-      <entry key="M5" value="11.189414681860836" />
-      <entry key="M10" value="12.670266457141937" />
-      <entry key="M15" value="15.365825562944032" />
-      <entry key="M30" value="28.596813758291574" />
-      <entry key="H1" value="87.98173110887117" />
-      <entry key="H2" value="291.7143837268829" />
-      <entry key="H4" value="706.726040427419" />
-      <entry key="D1" value="1826.0473663956843" />
-      <entry key="W1" value="2198.3834985744215" />
+      <entry key="MS100" value="0.0019803962774213274" />
+      <entry key="MS500" value="0.3111354576155087" />
+      <entry key="S2" value="1.122673177402542" />
+      <entry key="S5" value="1.5692538550222483" />
+      <entry key="S10" value="1.779232744733634" />
+      <entry key="S30" value="2.5420329795822596" />
+      <entry key="S60" value="4.265174018036708" />
+      <entry key="M2" value="6.781670518173255" />
+      <entry key="M5" value="11.407883961148228" />
+      <entry key="M10" value="19.300270420540063" />
+      <entry key="M15" value="30.579303102581232" />
+      <entry key="M30" value="76.21633990299507" />
+      <entry key="H1" value="166.1456516307159" />
+      <entry key="H2" value="354.23112243146676" />
+      <entry key="H4" value="752.0193637487023" />
+      <entry key="D1" value="2035.978572805912" />
+      <entry key="W1" value="2510.8398139654955" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -116,7 +121,7 @@
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "Add/DamageZone",
+    "git-widget-placeholder": "Add/UnitState",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -185,6 +190,7 @@
       <workItem from="1781163449254" duration="81000" />
       <workItem from="1781164603532" duration="3321000" />
       <workItem from="1781168643780" duration="6287000" />
+      <workItem from="1781181027184" duration="9337000" />
     </task>
     <servers />
   </component>
