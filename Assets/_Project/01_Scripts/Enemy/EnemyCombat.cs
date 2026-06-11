@@ -6,12 +6,14 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IAttackable
     [SerializeField] private UnitData unitData;
     
     public float CurrentHP {get; private set;}
+    public float MaxHP { get; private set; }
     public float CurrentDamage { get; private set; }
     public string Name{get; private set;}
 
     private void Start()
     {
-        CurrentHP = unitData.BaseHealth;
+        MaxHP = unitData.BaseHealth;
+        CurrentHP = MaxHP;
         CurrentDamage = unitData.BaseDamage;
         Name = unitData.UnitName;
     }

@@ -5,12 +5,12 @@
 
 ## 🛠️ 개발 환경 및 스택
 
-| 항목 | 내용 |
-|---|---|
-| **Engine** | Unity 2022.3 LTS |
-| **Language** | C# |
+| 항목 | 내용                    |
+|---|-----------------------|
+| **Engine** | Unity 6000.3.7f1 LTS  |
+| **Language** | C#                    |
 | **IDE** | Visual Studio / Rider |
-| **Platform** | PC (Windows) |
+| **Platform** | PC (Windows)          |
 
 ---
 
