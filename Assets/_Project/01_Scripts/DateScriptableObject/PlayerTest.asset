@@ -15,7 +15,7 @@ MonoBehaviour:
   unitName: Player
   baseDamage: 1
   baseSpeed: 1
-  baseHealth: 1
+  baseHealth: 15
   baseArmor: 1
   baseRange: 1
   baseShied: 1
