@@ -9,9 +9,10 @@ public class DamageZone : MonoBehaviour, IAttackable
     [SerializeField] private float damageInterval;
     [SerializeField] private LayerMask targetLayer;
 
+    private Vector3 _currentPos;
     private float _timer;
     private int _attackLevel;
-    private List<IDamageable> _targets;
+    private List<BaseStateManager> _targets;
     public float CurrentDamage { get; private set; }
     
 
@@ -20,7 +21,8 @@ public class DamageZone : MonoBehaviour, IAttackable
         _attackLevel = 1;
         CurrentDamage = itemData.Value * _attackLevel;
         _timer = 0;
-        _targets = new List<IDamageable>();
+        _targets = new List<BaseStateManager>();
+        _currentPos = transform.position + offset;
     }
 
 
@@ -45,13 +47,13 @@ public class DamageZone : MonoBehaviour, IAttackable
         {
             _targets.Clear();
         }
-        Collider[] targets = Physics.OverlapBox(transform.position, range,Quaternion.identity, targetLayer);
+        Collider[] targets = Physics.OverlapBox(_currentPos, range,Quaternion.identity, targetLayer);
 
         foreach (Collider target in targets)
         {
-            if (target.GetComponent<IDamageable>() != null)
+            if (target.GetComponent<BaseStateManager>() != null)
             {
-                _targets.Add(target.GetComponent<IDamageable>());
+                _targets.Add(target.GetComponent<BaseStateManager>());
             }
         }
     }
@@ -72,6 +74,6 @@ public class DamageZone : MonoBehaviour, IAttackable
     private void OnDrawGizmos()
     {
         Gizmos.color = Color.blue;
-        Gizmos.DrawWireCube(transform.position, range);
+        Gizmos.DrawWireCube(transform.position + offset, range);
     }
 }
