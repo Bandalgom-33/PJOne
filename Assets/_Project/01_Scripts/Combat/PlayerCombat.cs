@@ -14,10 +14,14 @@ public class PlayerCombat : MonoBehaviour, IAttackable
     private float _attackTimer;
     private List<EnemyStateManager> _targetEnemies = new List<EnemyStateManager>();
     private UnitData unitData;
+    private Animator _animator;
+
+    private static readonly int AttackHash = Animator.StringToHash("Attack");
 
     private void Awake()
     {
         unitData = this.GetComponent<PlayerStateManager>().UnitData;
+        _animator = GetComponent<Animator>();
     }
 
     private void Start()
@@ -33,6 +37,10 @@ public class PlayerCombat : MonoBehaviour, IAttackable
         if (InputManager.IsAttack && _attackTimer >= attackInterval)
         {
             Attack();
+            if (_animator != null)
+            {
+                _animator.SetTrigger(AttackHash);
+            }
             _attackTimer = 0;
             InputManager.EndAttack();
         }
