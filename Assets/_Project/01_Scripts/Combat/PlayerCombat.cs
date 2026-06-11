@@ -12,13 +12,15 @@ public class PlayerCombat : MonoBehaviour, IAttackable, IDamageable
     
     public float CurrentDamage { get; private set; }
     public float CurrentHP { get; private set; }
+    public float MaxHP { get; private set; }
 
     private float _attackTimer;
     private List<EnemyCombat> _targetEnemies = new List<EnemyCombat>();
-
+    
     private void Start()
     {
-        CurrentHP = unitData.BaseHealth;
+        MaxHP = unitData.BaseHealth;
+        CurrentHP = MaxHP;
         CurrentDamage = unitData.BaseDamage;
         _attackTimer = 0f;
     }
