@@ -138,6 +138,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStateManager
   CurrentState: 0
   unitDate: {fileID: 11400000, guid: 53d19c879fe9de944a24d030bb48ffcc, type: 2}
+  flashColor: {r: 1, g: 0, b: 0, a: 1}
+  flashDuration: 0.15
 --- !u!1 &249970712
 GameObject:
   m_ObjectHideFlags: 0
@@ -1938,6 +1940,14 @@ PrefabInstance:
     - target: {fileID: 5120724536234783804, guid: eb33967ce36b2fe498cf4cc7132d6d09, type: 3}
       propertyPath: m_Layer
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: eb33967ce36b2fe498cf4cc7132d6d09, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: aa135c13d72cc1848b52f125699144f8, type: 2}
+    - target: {fileID: 5866666021909216657, guid: eb33967ce36b2fe498cf4cc7132d6d09, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5897364122268946584, guid: eb33967ce36b2fe498cf4cc7132d6d09, type: 3}
       propertyPath: m_Layer
