@@ -1,8 +1,10 @@
-using UnityEngine;
+﻿using UnityEngine;
 
-public interface IHealingable 
+
+public interface IHealingable
+
 {
+
     float HealAmount { get; }
-    
     void Heal();
 }

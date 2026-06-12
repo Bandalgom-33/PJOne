@@ -1,9 +1,14 @@
-using System;
+﻿using System;
+
 using UnityEngine;
 
+
 public class HpBarBillBoard : MonoBehaviour
+
 {
+
     private Transform _mainCamera;
+
 
     private void Awake()
     {
@@ -12,6 +17,7 @@ public class HpBarBillBoard : MonoBehaviour
             _mainCamera = Camera.main.transform;
         }
     }
+
 
     private void LateUpdate()
     {

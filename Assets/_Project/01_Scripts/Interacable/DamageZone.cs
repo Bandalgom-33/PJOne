@@ -1,8 +1,12 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
+
 using UnityEngine;
 
+
 public class DamageZone : MonoBehaviour, IAttackable
+
 {
+
     [SerializeField] private ItemData itemData;
     [SerializeField] private Vector3 range;
     [SerializeField] private Vector3 offset = new Vector3(0,1,0);
@@ -14,7 +18,7 @@ public class DamageZone : MonoBehaviour, IAttackable
     private int _attackLevel;
     private List<BaseStateManager> _targets;
     public float CurrentDamage { get; private set; }
-    
+
 
     private void Awake()
     {
@@ -30,10 +34,12 @@ public class DamageZone : MonoBehaviour, IAttackable
     {
         _timer += Time.deltaTime;
         CheckInUnit();
+
         if (_targets != null && _timer >= damageInterval)
         {
             Attack();
         }
+
         if (_targets.Count <= 0)
         {
             _attackLevel = 1;
@@ -57,19 +63,20 @@ public class DamageZone : MonoBehaviour, IAttackable
             }
         }
     }
-    
+
     public void Attack()
     {
         if (_targets == null || _targets.Count == 0)return;
+
         foreach (IDamageable target in _targets)
         {
             target.TakeDamage(CurrentDamage);
         }
-
         _attackLevel++;
         CurrentDamage = itemData.Value * _attackLevel;
         _timer = 0;
     }
+
 
     private void OnDrawGizmos()
     {

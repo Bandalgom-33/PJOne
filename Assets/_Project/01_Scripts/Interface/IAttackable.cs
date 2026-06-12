@@ -1,7 +1,10 @@
-using UnityEngine;
+﻿using UnityEngine;
 
-public interface IAttackable 
+
+public interface IAttackable
+
 {
+
     float CurrentDamage { get; }
     void Attack();
 }
