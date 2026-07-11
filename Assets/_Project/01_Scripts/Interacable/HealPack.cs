@@ -31,7 +31,7 @@ public class HealPack : MonoBehaviour, IHealingable
                         generator.UseHealPack();
                     }
                     
-                    Destroy(gameObject);
+                    //Destroy(gameObject);
                 }
             }
         }

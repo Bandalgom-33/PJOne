@@ -4256,6 +4256,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: HealPackGenerator
       objectReference: {fileID: 0}
+    - target: {fileID: 8673049550093558233, guid: 1b5738573398d7c458db7f6e311fc277, type: 3}
+      propertyPath: spawnInterval
+      value: 0.1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
