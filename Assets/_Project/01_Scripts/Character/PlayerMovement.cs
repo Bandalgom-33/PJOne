@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.InputSystem;
 
 
@@ -45,8 +45,32 @@ public class PlayerMovement : MonoBehaviour
     }
 
 
+    // 캐릭터 이동, 회전, 애니메이션 처리
     private void Update()
     {
+        // 인벤토리 활성화 시 입력 차단, 정지
+        if (InventoryUI.IsOpen)
+        {
+            _movementInput = Vector2.zero;
+            _isSprint = false;
+            
+            if (!_controller.isGrounded)
+            {
+                _verticalVelocity.y += gravity * Time.deltaTime;
+                _controller.Move(new Vector3(0f, _verticalVelocity.y * Time.deltaTime, 0f));
+            }
+            else
+            {
+                _verticalVelocity.y = -2.0f;
+            }
+
+            if (animationController != null)
+            {
+                animationController.UpdateMoveAnimation(0f);
+            }
+            return;
+        }
+
         _movementInput = InputManager.Movement;
         _isSprint = InputManager.IsSprint;
         Vector3 currentmovement = Move() + Jump();

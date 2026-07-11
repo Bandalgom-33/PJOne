@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 using Unity.Cinemachine;
 
@@ -76,15 +76,23 @@ public class CameraController : MonoBehaviour
     }
 
 
+    // 카메라 전환, 줌 연산 수행
     private void Update()
     {
+        // 인벤토리 활성화 시 연산 생략
+        if (InventoryUI.IsOpen) return;
+
         HandleShoulderSwitch();
         HandleZoom();
     }
 
 
+    // 카메라 회전, 값 적용
     private void LateUpdate()
     {
+        // 인벤토리 활성화 시 회전 생략
+        if (InventoryUI.IsOpen) return;
+
         RotateCamera();
         ApplyCameraValues();
     }

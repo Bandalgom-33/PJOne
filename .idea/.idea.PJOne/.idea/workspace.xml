@@ -11,38 +11,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="99f0bb1f-1872-4efa-a3d0-59a19fe440d9" name="변경" comment="">
+      <change afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/InventorySlot.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/InventorySlot.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/SlotUi.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/SlotUi.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.PJOne/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.PJOne/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Model/jump forward.fbx.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Model/jump forward.fbx.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Plans.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Plans/fix-camera-rotation-cinemachine.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Plans/fix-camera-rotation-cinemachine.md.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Plans/player-animation-setup.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Plans/player-animation-setup.md.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Camera/CameraController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Camera/CameraController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Character/InputManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Character/InputManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Character/PlayerMovement.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Character/PlayerMovement.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Character/PlayerStateManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Character/PlayerStateManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Combat/PlayerCombat.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Combat/PlayerCombat.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Common/BaseStateManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Common/BaseStateManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Common/GlobalEnums.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Common/GlobalEnums.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/HealPack.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/HealPack.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/ItemData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/ItemData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/UnitData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/UnitData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/WeaponData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/WeaponData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyCombat.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyCombat.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyStateManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyStateManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/DamageZone.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/DamageZone.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/HealPack.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/HealPack.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/HealPackGenerator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interacable/HealPackGenerator.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interface/IAttackable.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interface/IAttackable.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interface/IDamageable.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interface/IDamageable.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interface/IHealingable.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Interface/IHealingable.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/GameOverUI.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/GameOverUI.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarBillBoard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarBillBoard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Project/06_Animations/PlayerAnimator.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/06_Animations/PlayerAnimator.controller" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.ai.assistant/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.ai.assistant/Settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,7 +33,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="30" />
+    <option name="cachedIndexableFilesCount" value="34" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -60,8 +43,13 @@
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/DamageZone.asset" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/DateScriptableObject/HealPack.asset" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Enemy/EnemyStateManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/Inventory.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/InventorySlot.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/InventoryUI.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Item/SlotUi.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarBillBoard.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/_Project/01_Scripts/Ui/HpBarController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@11343a6274f3/Runtime/TMP/TextMeshProUGUI.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -69,61 +57,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.768490587985961E-165" />
-      <entry key="MS500" value="1.5774859232025522E-33" />
-      <entry key="S2" value="6.3021889518257E-9" />
-      <entry key="S5" value="5.278387988836274E-4" />
-      <entry key="S10" value="0.028739663268962566" />
-      <entry key="S30" value="1.4482318765230247" />
-      <entry key="S60" value="5.725652979870001" />
-      <entry key="M2" value="12.17754211343802" />
-      <entry key="M5" value="19.584487550009" />
-      <entry key="M10" value="24.36762085615467" />
-      <entry key="M15" value="29.720244559678765" />
-      <entry key="M30" value="53.22233075137689" />
-      <entry key="H1" value="111.50979044748298" />
-      <entry key="H2" value="245.55990674270416" />
-      <entry key="H4" value="547.787287510152" />
-      <entry key="D1" value="1636.855099178502" />
-      <entry key="W1" value="2065.626084386269" />
+      <entry key="MS100" value="0.0019531249999999998" />
+      <entry key="MS500" value="0.2871745887492663" />
+      <entry key="S2" value="0.7323385542226513" />
+      <entry key="S5" value="0.9266582371840272" />
+      <entry key="S10" value="1.2787105133853978" />
+      <entry key="S30" value="2.8725503298043713" />
+      <entry key="S60" value="4.048895786811424" />
+      <entry key="M2" value="5.103954354898705" />
+      <entry key="M5" value="7.889097112630571" />
+      <entry key="M10" value="15.458093073046593" />
+      <entry key="M15" value="24.831569251870338" />
+      <entry key="M30" value="55.233003957462984" />
+      <entry key="H1" value="124.47902594837355" />
+      <entry key="H2" value="269.62068100617876" />
+      <entry key="H4" value="568.7876300378086" />
+      <entry key="D1" value="1851.0775426205018" />
+      <entry key="W1" value="2436.46455365189" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000209320321444" />
-      <entry key="S2" value="1.1202826336770872" />
-      <entry key="S5" value="1.429502757689916" />
-      <entry key="S10" value="1.6878917099506008" />
-      <entry key="S30" value="2.5666335480526907" />
-      <entry key="S60" value="3.923036951753494" />
-      <entry key="M2" value="5.593828727939882" />
-      <entry key="M5" value="7.345902589088375" />
-      <entry key="M10" value="8.577146704513982" />
-      <entry key="M15" value="10.252100160639" />
-      <entry key="M30" value="19.16853662779613" />
-      <entry key="H1" value="43.12709067717403" />
-      <entry key="H2" value="90.55975874535895" />
-      <entry key="H4" value="178.25983466982993" />
-      <entry key="D1" value="463.2377833510992" />
-      <entry key="W1" value="572.5624075704201" />
+      <entry key="MS500" value="1.0004651552724824" />
+      <entry key="S2" value="1.1468844218452556" />
+      <entry key="S5" value="1.4788653885229086" />
+      <entry key="S10" value="1.8022243863524414" />
+      <entry key="S30" value="2.3743756204468767" />
+      <entry key="S60" value="2.6447278625366746" />
+      <entry key="M2" value="2.909940134881384" />
+      <entry key="M5" value="3.963072848804434" />
+      <entry key="M10" value="7.082849718455117" />
+      <entry key="M15" value="11.188756507934857" />
+      <entry key="M30" value="23.525739507029392" />
+      <entry key="H1" value="46.68206154096795" />
+      <entry key="H2" value="92.6421647359503" />
+      <entry key="H4" value="182.14342553502948" />
+      <entry key="D1" value="529.8421276186307" />
+      <entry key="W1" value="682.9269926289325" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.811544180522932E-15" />
-      <entry key="MS500" value="0.001477178632949995" />
-      <entry key="S2" value="0.2804244641901808" />
-      <entry key="S5" value="0.8955163456164217" />
-      <entry key="S10" value="1.3896380472304688" />
-      <entry key="S30" value="3.842397848903346" />
-      <entry key="S60" value="9.504808334435287" />
-      <entry key="M2" value="17.661076802564136" />
-      <entry key="M5" value="26.869559148664397" />
-      <entry key="M10" value="32.908122559355434" />
-      <entry key="M15" value="39.941817394173015" />
-      <entry key="M30" value="72.36026786457435" />
-      <entry key="H1" value="154.60212420696794" />
-      <entry key="H2" value="336.0818284298538" />
-      <entry key="H4" value="726.0072394177907" />
-      <entry key="D1" value="2100.0740494459774" />
-      <entry key="W1" value="2638.185116248156" />
+      <entry key="MS100" value="0.00706703959106874" />
+      <entry key="MS500" value="0.4922269520835" />
+      <entry key="S2" value="1.4363962607363363" />
+      <entry key="S5" value="2.0969340377942194" />
+      <entry key="S10" value="2.8388027860626868" />
+      <entry key="S30" value="5.085388394717086" />
+      <entry key="S60" value="6.5879346388989894" />
+      <entry key="M2" value="7.951042302812048" />
+      <entry key="M5" value="11.818007655677814" />
+      <entry key="M10" value="22.511540685127684" />
+      <entry key="M15" value="35.9901251416086" />
+      <entry key="M30" value="78.72702781659557" />
+      <entry key="H1" value="171.12749344376834" />
+      <entry key="H2" value="362.226811503485" />
+      <entry key="H4" value="750.8927491992089" />
+      <entry key="D1" value="2380.898915281996" />
+      <entry key="W1" value="3119.3876446514923" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -135,30 +123,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "CodeLensConfigurable",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;CodeLensConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Unity 에디터에 연결.Unity 에디터에 연결">
     <configuration name="유닛 테스트(배치 모드)" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe" />
@@ -219,6 +207,10 @@
       <workItem from="1781181027184" duration="9337000" />
       <workItem from="1781191821950" duration="2282000" />
       <workItem from="1781269413438" duration="8324000" />
+      <workItem from="1783694837439" duration="5037000" />
+      <workItem from="1783751906454" duration="9200000" />
+      <workItem from="1783767132458" duration="23000" />
+      <workItem from="1783767784925" duration="1853000" />
     </task>
     <servers />
   </component>
