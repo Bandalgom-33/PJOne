@@ -19,3 +19,4 @@ MonoBehaviour:
   itemType: 1
   value: 100
   maxStack: 5
+  price: 5
