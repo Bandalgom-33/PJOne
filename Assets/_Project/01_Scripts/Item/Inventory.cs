@@ -1,24 +1,77 @@
 using System;
 using System.Collections.Generic;
 using _Project._01_Scripts.Item;
-
 using UnityEngine;
 
 public class Inventory : MonoBehaviour
 {
-    // 전역 싱글톤 인스턴스
     public static Inventory Instance { get; private set; }
-
-    // 최대 인벤토리 슬롯 수
     private const int MaxSlotCount = 12;
-
-    // 인벤토리 슬롯 데이터 목록
     private List<InventorySlot> _inventorySlots = new List<InventorySlot>();
-
-    // 인벤토리 슬롯 변경 이벤트
     public static event Action<List<InventorySlot>> SlotChanged;
 
-    // 싱글톤 초기화, 빈 슬롯 목록 생성
+    private int _gold = 0;
+    public int Gold => _gold;
+    public static event Action<int> GoldChanged;
+
+    // 골드 증가
+    public bool AddGold(int amount)
+    {
+        if (amount < 0) return false;
+        _gold += amount;
+        GoldChanged?.Invoke(_gold);
+        return true;
+    }
+
+    // 골드 감소
+    public bool RemoveGold(int amount)
+    {
+        if (amount < 0 || _gold < amount) return false;
+        _gold -= amount;
+        GoldChanged?.Invoke(_gold);
+        return true;
+    }
+
+    // 아이템 판매
+    public bool SellItem(int slotIndex)
+    {
+        if (slotIndex < 0 || slotIndex >= MaxSlotCount) return false;
+
+        InventorySlot slot = _inventorySlots[slotIndex];
+        if (slot == null || slot.ItemData == null) return false;
+
+        int sellPrice = slot.ItemData.Price;
+        AddGold(sellPrice);
+        slot.UseItem();
+
+        SlotChanged?.Invoke(_inventorySlots);
+        return true;
+    }
+
+    // 아이템 구매
+    public bool BuyItem(ItemData data, out string failReason)
+    {
+        failReason = string.Empty;
+        if (data == null) return false;
+
+        if (_gold < data.Price)
+        {
+            failReason = "골드가 부족합니다.";
+            return false;
+        }
+
+        bool addSuccess = AddItem(data, 1);
+        if (!addSuccess)
+        {
+            failReason = "인벤토리가 가득 찼습니다.";
+            return false;
+        }
+
+        RemoveGold(data.Price);
+        return true;
+    }
+
+    // 싱글톤 초기화 및 슬롯 생성
     private void Awake()
     {
         if (Instance == null)
@@ -37,19 +90,19 @@ public class Inventory : MonoBehaviour
         }
     }
 
-    // 초기 인벤토리 정보 발행
+    // 초기 상태 이벤트 호출
     private void Start()
     {
         SlotChanged?.Invoke(_inventorySlots);
     }
 
-    // 현재 슬롯 리스트 반환
+    // 인벤토리 슬롯 반환
     public List<InventorySlot> GetSlots()
     {
         return _inventorySlots;
     }
 
-    // 인벤토리 아이템 추가
+    // 아이템 획득
     public bool AddItem(ItemData data, int amount = 1)
     {
         if (data == null) return false;
@@ -88,7 +141,7 @@ public class Inventory : MonoBehaviour
         return false;
     }
 
-    // 지정 인덱스 아이템 사용
+    // 아이템 사용
     public bool UseItem(int slotIndex)
     {
         if (slotIndex < 0 || slotIndex >= MaxSlotCount) return false;

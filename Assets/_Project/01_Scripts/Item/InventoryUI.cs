@@ -7,26 +7,26 @@ using UnityEngine.UI;
 
 public class InventoryUI : MonoBehaviour
 {
-    // 인벤토리 활성화 플래그
     public static bool IsOpen { get; private set; }
 
     [Header("아이템 슬롯")]
-    [SerializeField] private GameObject slotPrefab;     // 슬롯 UI 프리팹
-    [SerializeField] private GameObject slotParent;     // 슬롯 정렬 부모 그리드
+    [SerializeField] private GameObject slotPrefab;
+    [SerializeField] private GameObject slotParent;
     
     [Header("UI 컴포넌트 참조")]
-    [SerializeField] private Button useItem;            // 사용 버튼
-    [SerializeField] private Button sellItem;           // 판매 버튼
-    [SerializeField] private Button exitUI;             // 닫기 버튼
-    [SerializeField] private GameObject selectSlotUI;   // 전체 화면 패널
-    [SerializeField] private TMP_Text itemDescriptionText; // 상세 설명 텍스트
+    [SerializeField] private Button useItem;
+    [SerializeField] private Button sellItem;
+    [SerializeField] private Button exitUI;
+    [SerializeField] private GameObject selectSlotUI;
+    [SerializeField] private TMP_Text itemDescriptionText;
+    [SerializeField] private TMP_Text playerGoldText;
     
-    private List<InventorySlot> _inventorySlots;        // 인벤토리 데이터 참조
-    private List<SlotUi> _slotUIs = new List<SlotUi>(); // 슬롯 UI 목록
-    private int _slotCount = 12;                        // 슬롯 최대 개수
-    private int _selectedSlotIndex = -1;                // 선택한 슬롯 인덱스
+    private List<InventorySlot> _inventorySlots;
+    private List<SlotUi> _slotUIs = new List<SlotUi>();
+    private int _slotCount = 12;
+    private int _selectedSlotIndex = -1;
 
-    // 초기 버튼 세팅, 슬롯 생성
+    // 슬롯 UI 동적 배치
     private void Awake()
     {
         if (exitUI != null) exitUI.onClick.AddListener(() => CloseInventory());
@@ -50,13 +50,13 @@ public class InventoryUI : MonoBehaviour
         }
     }
 
-    // 인벤토리 UI 상태 초기화
+    // 초기 상태 비활성화
     private void Start()
     {
         CloseInventory();
     }
 
-    // 단축키 토글, Esc 닫기 이벤트 감지
+    // 단축키 입력 감지
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.I))
@@ -71,26 +71,34 @@ public class InventoryUI : MonoBehaviour
         }
     }
 
-    // 인벤토리 데이터 갱신 이벤트 바인딩
+    // 이벤트 구독
     private void OnEnable()
     {
         Inventory.SlotChanged += UpdateSlots;
-        
+        Inventory.GoldChanged += UpdateGoldUI; 
+
         if (Inventory.Instance != null)
         {
             UpdateSlots(Inventory.Instance.GetSlots());
+            UpdateGoldUI(Inventory.Instance.Gold);
         }
     }
 
-    // 인벤토리 데이터 갱신 이벤트 바인딩 해제
+    // 이벤트 구독 해제
     private void OnDisable()
     {
         Inventory.SlotChanged -= UpdateSlots;
+        Inventory.GoldChanged -= UpdateGoldUI;
     }
 
-    // 인벤토리 UI 활성화, 마우스 잠금 해제
+    // 인벤토리 UI 활성화
     public void OpenInventory()
     {
+        if (ShopUI.Instance != null && ShopUI.IsOpen)
+        {
+            ShopUI.Instance.CloseShop();
+        }
+
         IsOpen = true;
         if (selectSlotUI != null) selectSlotUI.SetActive(true);
 
@@ -102,10 +110,20 @@ public class InventoryUI : MonoBehaviour
         if (Inventory.Instance != null)
         {
             UpdateSlots(Inventory.Instance.GetSlots());
+            UpdateGoldUI(Inventory.Instance.Gold);
         }
     }
 
-    // 인벤토리 UI 비활성화, 마우스 커서 잠금
+    // 소지 골드 UI 업데이트
+    private void UpdateGoldUI(int gold)
+    {
+        if (playerGoldText != null)
+        {
+            playerGoldText.text = $"{gold} G";
+        }
+    }
+
+    // 인벤토리 UI 비활성화
     public void CloseInventory()
     {
         IsOpen = false;
@@ -115,7 +133,7 @@ public class InventoryUI : MonoBehaviour
         Cursor.visible = false;
     }
 
-    // 슬롯 UI 새로고침
+    // 슬롯 UI 데이터 매핑
     private void UpdateSlots(List<InventorySlot> data)
     {
         _inventorySlots = data;
@@ -132,14 +150,14 @@ public class InventoryUI : MonoBehaviour
         UpdateDescription();
     }
 
-    // 지정 인덱스 슬롯 선택 처리
+    // 슬롯 선택 처리
     public void SelectSlot(int index)
     {
         _selectedSlotIndex = index;
         UpdateDescription();
     }
 
-    // 설명 텍스트, 버튼 활성화 상태 갱신
+    // 아이템 상세 설명 및 버튼 제어
     private void UpdateDescription()
     {
         if (itemDescriptionText == null) return;
@@ -155,13 +173,15 @@ public class InventoryUI : MonoBehaviour
         InventorySlot selectedSlot = _inventorySlots[_selectedSlotIndex];
         ItemData item = selectedSlot.ItemData;
 
-        itemDescriptionText.text = $"<b>[ {item.ItemName} ]</b>\n\n{item.ItemDescription}\n\n보유량: {selectedSlot.Count} / {item.MaxStack}";
+        itemDescriptionText.text = $"<b>[ {item.ItemName} ]</b>\n\n{item.ItemDescription}\n\n보유량: {selectedSlot.Count} / {item.MaxStack}\n가치: {item.Price} G";
         
         if (useItem != null) useItem.interactable = true;
         if (sellItem != null) sellItem.interactable = true;
     }
 
-    // 선택 아이템 사용
+    /// <summary>
+    /// 선택한 아이템을 소모하는 버튼 이벤트 처리기
+    /// </summary>
     private void UseSelectedItem()
     {
         if (_selectedSlotIndex < 0 || Inventory.Instance == null) return;
@@ -173,15 +193,18 @@ public class InventoryUI : MonoBehaviour
         }
     }
 
-    // 선택 아이템 판매 시도
+    /// <summary>
+    /// 선택된 아이템을 판매하고 UI를 갱신하는 버튼 이벤트 처리기
+    /// </summary>
     private void SellSelectedItem()
     {
-        if (_selectedSlotIndex < 0 || _inventorySlots == null) return;
+        if (_selectedSlotIndex < 0 || Inventory.Instance == null) return;
 
-        InventorySlot selectedSlot = _inventorySlots[_selectedSlotIndex];
-        if (selectedSlot.ItemData != null)
+        bool sellSuccess = Inventory.Instance.SellItem(_selectedSlotIndex);
+        if (sellSuccess)
         {
-            Debug.Log($"[판매 시도 디버그] 아이템 판매 시도: {selectedSlot.ItemData.ItemName} (수량: {selectedSlot.Count})");
+            // 판매 성공 시 슬롯 정보 갱신
+            UpdateSlots(Inventory.Instance.GetSlots());
         }
     }
 }
